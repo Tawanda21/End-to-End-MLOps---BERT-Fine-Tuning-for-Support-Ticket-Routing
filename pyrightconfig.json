@@ -1,0 +1,16 @@
+{
+  "typeCheckingMode": "basic",
+  "include": ["src/**/*.py"],
+  "exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    ".venv",
+    "artifacts"
+  ],
+  "reportMissingTypeStubs": false,
+  "reportMissingImports": false,
+  "reportUnusedVariable": "information",
+  "reportUnusedImport": "warning",
+  "pythonVersion": "3.12",
+  "pythonPlatform": "Windows"
+}

@@ -1,0 +1,16 @@
+text,label
+Invoice charged twice this month,billing
+Need refund for duplicate payment,billing
+Cannot update card details for renewal,billing
+Subscription renewal failed,billing
+Credit applied but invoice not updated,billing
+Cannot reset my account password,account
+Unable to verify MFA code,account
+Team workspace invite link expired,account
+Need to transfer ownership to another user,account
+Can't remove member from team,account
+Mobile app crashes at login,technical
+Export to CSV fails with error code 502,technical
+Dashboard takes forever to load,technical
+API returns 500 error intermittently,technical
+Real-time sync stopped working,technical
